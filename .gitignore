@@ -1,0 +1,38 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.selenium/
+chromedriver*.exe
+browser-profile*/
+chrome-profile*/
+user-data-dir/
+User Data/
+scoped_dir*/
+*.log
+
+# Local secrets and editor settings
+.env
+.env.*
+*.local
+*.local.*
+*credential*
+*secret*
+*token*
+*password*
+*.pem
+*.key
+*.p12
+*.pfx
+.netrc
+_netrc
+.aws/
+.ssh/
+.vscode/
+
+# Generated reports can embed machine details, screenshots, and page state.
+reports/*
+!reports/screenshots/
+reports/screenshots/*
+!reports/screenshots/.gitkeep
